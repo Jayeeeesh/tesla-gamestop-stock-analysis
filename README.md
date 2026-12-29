@@ -33,6 +33,16 @@ A Python-based data analysis project exploring the relationship between historic
 5. Convert revenue values into numeric data.
 6. Generate stock price and revenue dashboards.
 
+## Dashboard Preview
+
+### Tesla (TSLA)
+
+![Tesla Stock Price and Revenue](./tesla-dashboard.png)
+
+### GameStop (GME)
+
+![GameStop Stock Price and Revenue](./gamestop-dashboard.png)
+
 ## Key Findings
 
 ### Tesla (TSLA)
