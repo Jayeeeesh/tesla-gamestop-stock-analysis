@@ -68,7 +68,7 @@ cd tesla-gamestop-stock-analysis
 Install the required dependencies.
 
 ```bash
-pip install pandas yfinance requests beautifulsoup4 matplotlib jupyterlab nbformat
+pip install -r requirements.txt
 ```
 
 Launch JupyterLab.
